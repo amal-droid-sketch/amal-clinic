@@ -11,7 +11,7 @@ const inter = Inter({ subsets: ["latin"] })
 export const metadata = {
   title: "Amal Clinic - Free Healthcare Services in Rhode Island",
   description:
-    "Amal Clinic provides free healthcare services to underserved communities in Rhode Island, focusing on immigrant populations.",
+    "Amal Clinic provides free healthcare services to communities in Rhode Island, focusing on immigrant populations.",
     generator: 'v0.dev'
 }
 

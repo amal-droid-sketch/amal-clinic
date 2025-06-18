@@ -17,14 +17,14 @@ export default function Footer() {
               <span className="text-lg font-bold text-rose-700">Amal Clinic</span>
             </Link>
             <p className="text-sm text-gray-600 text-center md:text-left">
-              {translate("Providing free healthcare to underserved communities in Rhode Island")}
+              {translate("Providing free healthcare to   communities in Rhode Island")}
             </p>
           </div>
           <div className="flex flex-col items-center md:items-end gap-2">
             <p className="text-sm text-gray-600">
               {translate("For appointments, call")}:{" "}
-              <a href="tel:+14015551234" className="font-medium hover:text-rose-600">
-                (401) 555-1234
+              <a href="tel:+14013731715" className="font-medium hover:text-rose-600">
+                (401) 373-1715
               </a>
             </p>
             <p className="text-xs text-gray-500">

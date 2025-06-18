@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button"
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet"
 import LanguageSelector from "@/components/language-selector"
 import { useState } from "react"
-import { useLanguage } from "@/components/language_context"
+import { useLanguage } from "@/components/language-context"
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false)
@@ -17,7 +17,7 @@ export default function Header() {
       <div className="container flex h-16 items-center justify-between px-4 md:px-6">
         <Link href="/" className="flex items-center gap-2">
           <Stethoscope className="h-6 w-6 text-rose-600" />
-          <span className="text-xl font-bold text-rose-700">Amal Clinic</span>
+          <span className="text-xl font-bold text-rose-700">{translate("Amal Clinic")}</span>
         </Link>
         <nav className="hidden md:flex gap-6 items-center">
           <Link href="/#dates" className="text-sm font-medium hover:text-rose-600 transition-colors">
@@ -32,12 +32,9 @@ export default function Header() {
           <Link href="/#contact" className="text-sm font-medium hover:text-rose-600 transition-colors">
             {translate("Contact")}
           </Link>
-          <Link href="/leadership" className="text-sm font-medium hover:text-rose-600 transition-colors">
-            {translate("Leadership")}
-          </Link>
           <LanguageSelector />
           <Button asChild size="sm" className="bg-rose-600 hover:bg-rose-700">
-            <a href="tel:+14015551234">{translate("Call for Appointment")}</a>
+            <a href="tel:+14013731715">{translate("Call for Appointment")}</a>
           </Button>
         </nav>
         <div className="flex md:hidden items-center gap-4">
@@ -79,15 +76,8 @@ export default function Header() {
                 >
                   {translate("Contact")}
                 </Link>
-                <Link
-                  href="/leadership"
-                  className="text-lg font-medium hover:text-rose-600 transition-colors"
-                  onClick={() => setIsOpen(false)}
-                >
-                  {translate("Leadership")}
-                </Link>
                 <Button asChild size="sm" className="bg-rose-600 hover:bg-rose-700 mt-4">
-                  <a href="tel:+14015551234">{translate("Call for Appointment")}</a>
+                  <a href="tel:+14013731715">{translate("Call for Appointment")}</a>
                 </Button>
               </div>
             </SheetContent>

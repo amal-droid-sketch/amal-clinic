@@ -26,7 +26,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       Contact: "اتصل بنا",
       Leadership: "فريق القيادة",
       "Call for Appointment": "اتصل لتحديد موعد",
-      "Providing free healthcare to underserved communities in Rhode Island":
+      "Providing free healthcare to   communities in Rhode Island":
         "تقديم الرعاية الصحية المجانية للمجتمعات المحرومة في رود آيلاند",
       "For appointments, call": "للمواعيد، اتصل",
       "All rights reserved": "جميع الحقوق محفوظة",
@@ -76,6 +76,11 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       "Services:": "الخدمات:",
       Wednesday: "الأربعاء",
       "Dermatology consultations available": "استشارات الأمراض الجلدية متاحة",
+      "Amal Clinic is dedicated to providing quality healthcare to underserved populations in Rhode Island who are underinsured or uninsured, with a special focus on immigrant communities.": "عيادة أمل مكرسة لتقديم رعاية صحية عالية الجودة للسكان المحرومين في رود آيلاند الذين يعانون من نقص التأمين أو عدم وجوده، مع التركيز بشكل خاص على مجتمعات المهاجرين.",
+      "We strive to create a welcoming environment where patients from all backgrounds can receive compassionate care regardless of their ability to pay.": "نسعى جاهدين لخلق بيئة ترحيبية حيث يمكن للمرضى من جميع الخلفيات الحصول على رعاية رحيمة بغض النظر عن قدرتهم على الدفع.",
+      "Our team includes Arabic-speaking staff among others to ensure clear communication with our patients.": "يضم فريقنا موظفين يتحدثون العربية من بين آخرين لضمان التواصل الواضح مع مرضانا.",
+      "Healthcare professionals caring for patients": "مهنيو الرعاية الصحية يعتنون بالمرضى",
+      "CANCELLED": "ملغاة"
     },
     es: {
       "Clinic Dates": "Fechas de la Clínica",
@@ -84,7 +89,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       Contact: "Contacto",
       Leadership: "Liderazgo",
       "Call for Appointment": "Llamar para Cita",
-      "Providing free healthcare to underserved communities in Rhode Island":
+      "Providing free healthcare to   communities in Rhode Island":
         "Proporcionando atención médica gratuita a comunidades desatendidas en Rhode Island",
       "For appointments, call": "Para citas, llame",
       "All rights reserved": "Todos los derechos reservados",
@@ -134,6 +139,11 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       "Services:": "Servicios:",
       Wednesday: "Miércoles",
       "Dermatology consultations available": "Consultas dermatológicas disponibles",
+      "Amal Clinic is dedicated to providing quality healthcare to underserved populations in Rhode Island who are underinsured or uninsured, with a special focus on immigrant communities.": "La Clínica Amal se dedica a proporcionar atención médica de calidad a las poblaciones desatendidas en Rhode Island que no tienen seguro o tienen un seguro insuficiente, con un enfoque especial en las comunidades de inmigrantes.",
+      "We strive to create a welcoming environment where patients from all backgrounds can receive compassionate care regardless of their ability to pay.": "Nos esforzamos por crear un ambiente acogedor donde los pacientes de todos los orígenes puedan recibir una atención compasiva independientemente de su capacidad de pago.",
+      "Our team includes Arabic-speaking staff among others to ensure clear communication with our patients.": "Nuestro equipo incluye personal que habla árabe, entre otros, para garantizar una comunicación clara con nuestros pacientes.",
+      "Healthcare professionals caring for patients": "Profesionales de la salud atendiendo a los pacientes",
+      "CANCELLED": "CANCELADO"
     },
     hi: {
       "Clinic Dates": "क्लिनिक तिथियां",
@@ -142,7 +152,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       Contact: "संपर्क",
       Leadership: "नेतृत्व",
       "Call for Appointment": "अपॉइंटमेंट के लिए कॉल करें",
-      "Providing free healthcare to underserved communities in Rhode Island":
+      "Providing free healthcare to   communities in Rhode Island":
         "रोड आइलैंड में अल्पसेवित समुदायों को मुफ्त स्वास्थ्य सेवा प्रदान करना",
       "For appointments, call": "अपॉइंटमेंट के लिए, कॉल करें",
       "All rights reserved": "सर्वाधिकार सुरक्षित",
@@ -191,7 +201,12 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       "5:30 PM - 8:30 PM": "शाम 5:30 - रात 8:30",
       "Services:": "सेवाएं:",
       Wednesday: "बुधवार",
-      "Dermatology consultations available": "त्वचा विज्ञान परामर्श उपलब्ध",
+      "Dermatology consultations available": "त्वचाविज्ञान परामर्श उपलब्ध है",
+      "Amal Clinic is dedicated to providing quality healthcare to underserved populations in Rhode Island who are underinsured or uninsured, with a special focus on immigrant communities.": "अमल क्लिनिक रोड आइलैंड में उन वंचित आबादी को गुणवत्तापूर्ण स्वास्थ्य सेवा प्रदान करने के लिए समर्पित है जो कम बीमित हैं या बिना बीमा के हैं, जिसमें अप्रवासी समुदायों पर विशेष ध्यान दिया गया है।",
+      "We strive to create a welcoming environment where patients from all backgrounds can receive compassionate care regardless of their ability to pay.": "हम एक स्वागत योग्य वातावरण बनाने का प्रयास करते हैं जहाँ सभी पृष्ठभूमि के रोगी भुगतान करने की अपनी क्षमता की परवाह किए बिना दयालु देखभाल प्राप्त कर सकें।",
+      "Our team includes Arabic-speaking staff among others to ensure clear communication with our patients.": "हमारी टीम में हमारे रोगियों के साथ स्पष्ट संचार सुनिश्चित करने के लिए अन्य लोगों के अलावा अरबी भाषी कर्मचारी भी शामिल हैं।",
+      "Healthcare professionals caring for patients": "स्वास्थ्यकर्मी मरीजों की देखभाल कर रहे हैं",
+      "CANCELLED": "रद्द"
     },
     ur: {
       "Clinic Dates": "کلینک کی تاریخیں",
@@ -200,7 +215,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       Contact: "رابطہ",
       Leadership: "قیادت",
       "Call for Appointment": "اپائنٹمنٹ کے لیے کال کریں",
-      "Providing free healthcare to underserved communities in Rhode Island":
+      "Providing free healthcare to   communities in Rhode Island":
         "روڈ آئلینڈ میں کم خدمت والے برادریوں کو مفت صحت کی دیکھ بھال فراہم کرنا",
       "For appointments, call": "اپائنٹمنٹس کے لیے، کال کریں",
       "All rights reserved": "جملہ حقوق محفوظ ہیں",
@@ -249,7 +264,12 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       "5:30 PM - 8:30 PM": "شام 5:30 - رات 8:30",
       "Services:": "خدمات:",
       Wednesday: "بدھ",
-      "Dermatology consultations available": "جلد کے امراض کی مشاورت دستیاب ہے",
+      "Dermatology consultations available": "ڈرمیٹولوجی مشاورت دستیاب ہے۔",
+      "Amal Clinic is dedicated to providing quality healthcare to underserved populations in Rhode Island who are underinsured or uninsured, with a special focus on immigrant communities.": "امل کلینک رہوڈ آئی لینڈ میں ان کم خدمت شدہ آبادیوں کو معیاری صحت کی دیکھ بھال فراہم کرنے کے لیے وقف ہے جو کم بیمہ شدہ ہیں یا غیر بیمہ شدہ ہیں، جس میں تارکین وطن برادریوں پر خصوصی توجہ دی گئی ہے۔",
+      "We strive to create a welcoming environment where patients from all backgrounds can receive compassionate care regardless of their ability to pay.": "ہم ایک خوش آئند ماحول بنانے کی کوشش کرتے ہیں جہاں تمام پس منظر کے مریض اپنی ادائیگی کی اہلیت سے قطع نظر ہمدردانہ دیکھ بھال حاصل کر سکیں۔",
+      "Our team includes Arabic-speaking staff among others to ensure clear communication with our patients.": "ہماری ٹیم میں ہمارے مریضوں کے ساتھ واضح مواصلت کو یقینی بنانے کے لیے دیگر کے علاوہ عربی بولنے والا عملہ بھی شامل ہے۔",
+      "Healthcare professionals caring for patients": "صحت کی دیکھ بھال کرنے والے پیشہ ور مریضوں کی دیکھ بھال کرتے ہیں۔",
+      "CANCELLED": "منسوخ"
     },
   }
 
