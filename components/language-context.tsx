@@ -26,8 +26,8 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       Contact: "اتصل بنا",
       Leadership: "فريق القيادة",
       "Call for Appointment": "اتصل لتحديد موعد",
-      "Providing free healthcare to   communities in Rhode Island":
-        "تقديم الرعاية الصحية المجانية للمجتمعات المحرومة في رود آيلاند",
+      "Providing free healthcare services to communities in Rhode Island":
+        "تقديم الرعاية الصحية المجانية للمجتمعات في رود آيلاند",
       "For appointments, call": "للمواعيد، اتصل",
       "All rights reserved": "جميع الحقوق محفوظة",
       "Primary Care": "الرعاية الأولية",
@@ -80,7 +80,18 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       "We strive to create a welcoming environment where patients from all backgrounds can receive compassionate care regardless of their ability to pay.": "نسعى جاهدين لخلق بيئة ترحيبية حيث يمكن للمرضى من جميع الخلفيات الحصول على رعاية رحيمة بغض النظر عن قدرتهم على الدفع.",
       "Our team includes Arabic-speaking staff among others to ensure clear communication with our patients.": "يضم فريقنا موظفين يتحدثون العربية من بين آخرين لضمان التواصل الواضح مع مرضانا.",
       "Healthcare professionals caring for patients": "مهنيو الرعاية الصحية يعتنون بالمرضى",
-      "CANCELLED": "ملغاة"
+      "CANCELLED": "ملغاة",
+      "In partnership with": "بالشراكة مع",
+      "Email Us": "راسلنا",
+      "Email": "البريد الإلكتروني",
+      "Send us an email": "أرسل لنا رسالة إلكترونية",
+      "Or email": "أو راسلنا على",
+      "Call or Email for Appointment": "اتصل أو راسلنا لتحديد موعد",
+      "Arabic": "العربية",
+      "Urdu": "الأردية",
+      "Pashto/Dari": "الباشتو/الداري",
+      "French": "الفرنسية",
+      "Languages available": "اللغات المتاحة"
     },
     es: {
       "Clinic Dates": "Fechas de la Clínica",
@@ -89,8 +100,8 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       Contact: "Contacto",
       Leadership: "Liderazgo",
       "Call for Appointment": "Llamar para Cita",
-      "Providing free healthcare to   communities in Rhode Island":
-        "Proporcionando atención médica gratuita a comunidades desatendidas en Rhode Island",
+      "Providing free healthcare services to communities in Rhode Island":
+        "Proporcionando atención médica gratuita a comunidades en Rhode Island",
       "For appointments, call": "Para citas, llame",
       "All rights reserved": "Todos los derechos reservados",
       "Primary Care": "Atención Primaria",
@@ -143,7 +154,18 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       "We strive to create a welcoming environment where patients from all backgrounds can receive compassionate care regardless of their ability to pay.": "Nos esforzamos por crear un ambiente acogedor donde los pacientes de todos los orígenes puedan recibir una atención compasiva independientemente de su capacidad de pago.",
       "Our team includes Arabic-speaking staff among others to ensure clear communication with our patients.": "Nuestro equipo incluye personal que habla árabe, entre otros, para garantizar una comunicación clara con nuestros pacientes.",
       "Healthcare professionals caring for patients": "Profesionales de la salud atendiendo a los pacientes",
-      "CANCELLED": "CANCELADO"
+      "CANCELLED": "CANCELADO",
+      "In partnership with": "En asociación con",
+      "Email Us": "Envíanos un Email",
+      "Email": "Email",
+      "Send us an email": "Envíanos un email",
+      "Or email": "O envía un email",
+      "Call or Email for Appointment": "Llame o Envíe Email para Cita",
+      "Arabic": "Árabe",
+      "Urdu": "Urdu",
+      "Pashto/Dari": "Pashto/Dari",
+      "French": "Francés",
+      "Languages available": "Idiomas disponibles"
     },
     hi: {
       "Clinic Dates": "क्लिनिक तिथियां",
@@ -152,8 +174,8 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       Contact: "संपर्क",
       Leadership: "नेतृत्व",
       "Call for Appointment": "अपॉइंटमेंट के लिए कॉल करें",
-      "Providing free healthcare to   communities in Rhode Island":
-        "रोड आइलैंड में अल्पसेवित समुदायों को मुफ्त स्वास्थ्य सेवा प्रदान करना",
+      "Providing free healthcare services to communities in Rhode Island":
+        "रोड आइलैंड में समुदायों को मुफ्त स्वास्थ्य सेवा प्रदान करना",
       "For appointments, call": "अपॉइंटमेंट के लिए, कॉल करें",
       "All rights reserved": "सर्वाधिकार सुरक्षित",
       "Primary Care": "प्राथमिक देखभाल",
@@ -206,7 +228,18 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       "We strive to create a welcoming environment where patients from all backgrounds can receive compassionate care regardless of their ability to pay.": "हम एक स्वागत योग्य वातावरण बनाने का प्रयास करते हैं जहाँ सभी पृष्ठभूमि के रोगी भुगतान करने की अपनी क्षमता की परवाह किए बिना दयालु देखभाल प्राप्त कर सकें।",
       "Our team includes Arabic-speaking staff among others to ensure clear communication with our patients.": "हमारी टीम में हमारे रोगियों के साथ स्पष्ट संचार सुनिश्चित करने के लिए अन्य लोगों के अलावा अरबी भाषी कर्मचारी भी शामिल हैं।",
       "Healthcare professionals caring for patients": "स्वास्थ्यकर्मी मरीजों की देखभाल कर रहे हैं",
-      "CANCELLED": "रद्द"
+      "CANCELLED": "रद्द",
+      "In partnership with": "के साथ साझेदारी में",
+      "Email Us": "हमें ईमेल करें",
+      "Email": "ईमेल",
+      "Send us an email": "हमें एक ईमेल भेजें",
+      "Or email": "या ईमेल करें",
+      "Call or Email for Appointment": "अपॉइंटमेंट के लिए कॉल या ईमेल करें",
+      "Arabic": "अरबी",
+      "Urdu": "उर्दू",
+      "Pashto/Dari": "पश्तो/दारी",
+      "French": "फ्रेंच",
+      "Languages available": "उपलब्ध भाषाएं"
     },
     ur: {
       "Clinic Dates": "کلینک کی تاریخیں",
@@ -215,8 +248,8 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       Contact: "رابطہ",
       Leadership: "قیادت",
       "Call for Appointment": "اپائنٹمنٹ کے لیے کال کریں",
-      "Providing free healthcare to   communities in Rhode Island":
-        "روڈ آئلینڈ میں کم خدمت والے برادریوں کو مفت صحت کی دیکھ بھال فراہم کرنا",
+      "Providing free healthcare services to communities in Rhode Island":
+        "روڈ آئلینڈ میں برادریوں کو مفت صحت کی دیکھ بھال فراہم کرنا",
       "For appointments, call": "اپائنٹمنٹس کے لیے، کال کریں",
       "All rights reserved": "جملہ حقوق محفوظ ہیں",
       "Primary Care": "بنیادی دیکھ بھال",
@@ -269,7 +302,18 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       "We strive to create a welcoming environment where patients from all backgrounds can receive compassionate care regardless of their ability to pay.": "ہم ایک خوش آئند ماحول بنانے کی کوشش کرتے ہیں جہاں تمام پس منظر کے مریض اپنی ادائیگی کی اہلیت سے قطع نظر ہمدردانہ دیکھ بھال حاصل کر سکیں۔",
       "Our team includes Arabic-speaking staff among others to ensure clear communication with our patients.": "ہماری ٹیم میں ہمارے مریضوں کے ساتھ واضح مواصلت کو یقینی بنانے کے لیے دیگر کے علاوہ عربی بولنے والا عملہ بھی شامل ہے۔",
       "Healthcare professionals caring for patients": "صحت کی دیکھ بھال کرنے والے پیشہ ور مریضوں کی دیکھ بھال کرتے ہیں۔",
-      "CANCELLED": "منسوخ"
+      "CANCELLED": "منسوخ",
+      "In partnership with": "کے ساتھ شراکت میں",
+      "Email Us": "ہمیں ای میل کریں",
+      "Email": "ای میل",
+      "Send us an email": "ہمیں ای میل بھیجیں",
+      "Or email": "یا ای میل کریں",
+      "Call or Email for Appointment": "اپائنٹمنٹ کے لیے کال یا ای میل کریں",
+      "Arabic": "عربی",
+      "Urdu": "اردو",
+      "Pashto/Dari": "پشتو/داری",
+      "French": "فرانسیسی",
+      "Languages available": "دستیاب زبانیں"
     },
   }
 

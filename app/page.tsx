@@ -1,7 +1,7 @@
 "use client"
 
 import Link from "next/link"
-import { Calendar, Phone, Languages, Stethoscope, MapPin } from "lucide-react"
+import { Calendar, Phone, Languages, Stethoscope, MapPin, Mail } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import ClinicDates from "@/components/clinic-dates"
 import ServiceCard from "@/components/service-card"
@@ -17,19 +17,30 @@ export default function Home() {
         <section className="bg-gradient-to-b from-amber-50 to-white py-12 md:py-20">
           <div className="container px-4 md:px-6">
             <div className="flex flex-col items-center space-y-4 text-center">
-              <div className="inline-flex items-center gap-2">
-                <Stethoscope className="h-8 w-8 text-rose-500" />
+              <div className="inline-flex items-center gap-3">
+                <div className="flex flex-col items-center gap-1">
+                  <img src="/amal_logo.png" alt="Amal Clinic Logo" className="h-16 w-16" />
+                  <img src="/esperanza_logo.png" alt="Esperanza Logo" className="h-12 w-auto" />
+                </div>
                 <h1 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl lg:text-6xl text-rose-700">
                   {translate("Amal Clinic")}
                 </h1>
               </div>
               <p className="mx-auto max-w-[700px] text-lg text-gray-700 md:text-xl">
-                {translate("Providing free healthcare services to underserved communities in Rhode Island")}
+                {translate("Providing free healthcare services to communities in Rhode Island")}
               </p>
-              <div className="flex flex-col sm:flex-row gap-4 mt-6">
+              <p className="text-lg text-gray-700 font-medium">
+                {translate("Call or Email for Appointment")}
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4 mt-4">
                 <Button asChild size="lg" className="bg-rose-600 hover:bg-rose-700">
                   <a href="tel:+14013731715">
-                    <Phone className="mr-2 h-4 w-4" /> {translate("Call for Appointment")}: {translate("(401) 373-1715")}
+                    <Phone className="mr-2 h-4 w-4" /> {translate("(401) 373-1715")}
+                  </a>
+                </Button>
+                <Button asChild size="lg" variant="outline" className="border-rose-600 text-rose-600 hover:bg-rose-50">
+                  <a href="mailto:amalclinic@aplacetobehealthy.org">
+                    <Mail className="mr-2 h-4 w-4" /> amalclinic@aplacetobehealthy.org
                   </a>
                 </Button>
               </div>
@@ -66,7 +77,7 @@ export default function Home() {
                 {translate("We provide primary care services every clinic day, with specialty services on specific dates.")}
               </p>
             </div>
-            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
               <ServiceCard
                 title={translate("Primary Care")}
                 description={translate("General health check-ups, preventive care, and management of chronic conditions.")}
@@ -88,8 +99,7 @@ export default function Home() {
             </div>
             <div className="mt-8 text-center">
               <p className="text-gray-700">
-                <strong>{translate("Translation services available")}:</strong>{" "}
-                {translate("Arabic translators are always present, with other languages available upon request.")}
+                <strong>{translate("Translation services available")}</strong>{" "}
               </p>
             </div>
           </div>
@@ -133,12 +143,18 @@ export default function Home() {
                 {translate("For appointments or inquiries, please call us or visit during clinic hours.")}
               </p>
             </div>
-            <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
               <div className="flex flex-col items-center p-6 bg-white rounded-lg shadow-sm border border-gray-200">
                 <Phone className="h-10 w-10 text-rose-600 mb-4" />
                 <h3 className="text-xl font-bold mb-2">{translate("Phone")}</h3>
                 <p className="text-gray-700 text-center">{translate("(401) 373-1715")}</p>
                 <p className="text-sm text-gray-500 mt-2">{translate("Call to schedule an appointment")}</p>
+              </div>
+              <div className="flex flex-col items-center p-6 bg-white rounded-lg shadow-sm border border-gray-200">
+                <Mail className="h-10 w-10 text-rose-600 mb-4" />
+                <h3 className="text-xl font-bold mb-2">{translate("Email")}</h3>
+                <p className="text-gray-700 text-center text-sm break-all">{translate("amalclinic@aplacetobehealthy.org")}</p>
+                <p className="text-sm text-gray-500 mt-2">{translate("Send us an email")}</p>
               </div>
               <div className="flex flex-col items-center p-6 bg-white rounded-lg shadow-sm border border-gray-200">
                 <MapPin className="h-10 w-10 text-rose-600 mb-4" />
@@ -156,8 +172,13 @@ export default function Home() {
               <div className="flex flex-col items-center p-6 bg-white rounded-lg shadow-sm border border-gray-200">
                 <Languages className="h-10 w-10 text-rose-600 mb-4" />
                 <h3 className="text-xl font-bold mb-2">{translate("Translation")}</h3>
-                <p className="text-gray-700 text-center">{translate("Arabic translation always available")}</p>
-                <p className="text-sm text-gray-500 mt-2">{translate("Other languages upon request")}</p>
+                <div className="text-gray-700 text-center text-sm">
+                  <p>{translate("Arabic")}</p>
+                  <p>{translate("Urdu")}</p>
+                  <p>{translate("Pashto/Dari")}</p>
+                  <p>{translate("French")}</p>
+                </div>
+                <p className="text-sm text-gray-500 mt-2">{translate("Languages available")}</p>
               </div>
             </div>
           </div>

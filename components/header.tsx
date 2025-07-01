@@ -16,7 +16,10 @@ export default function Header() {
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-16 items-center justify-between px-4 md:px-6">
         <Link href="/" className="flex items-center gap-2">
-          <Stethoscope className="h-6 w-6 text-rose-600" />
+          <div className="flex flex-col items-center">
+            <img src="/amal_logo.png" alt="Amal Clinic Logo" className="h-8 w-8" />
+            <img src="/esperanza_logo.png" alt="Esperanza Logo" className="h-6 w-auto" />
+          </div>
           <span className="text-xl font-bold text-rose-700">{translate("Amal Clinic")}</span>
         </Link>
         <nav className="hidden md:flex gap-6 items-center">
