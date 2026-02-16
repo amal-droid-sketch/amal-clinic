@@ -26,8 +26,8 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       Contact: "اتصل بنا",
       Leadership: "فريق القيادة",
       "Call for Appointment": "اتصل لتحديد موعد",
-      "Providing free healthcare services to communities in Rhode Island":
-        "تقديم الرعاية الصحية المجانية للمجتمعات في رود آيلاند",
+      "Clinica Esperanza/Hope Clinic serves as the home of Amal Clinic. Through this partnership, we provide free healthcare services to uninsured patients throughout Rhode Island.":
+        "عيادة إسبيرانزا/كلينيك الأمل هي موطن عيادة أمل. من خلال هذه الشراكة، نقدم خدمات رعاية صحية مجانية للمرضى غير المؤمن عليهم في جميع أنحاء رود آيلاند.",
       "For appointments, call": "للمواعيد، اتصل",
       "All rights reserved": "جميع الحقوق محفوظة",
       "Primary Care": "الرعاية الأولية",
@@ -74,6 +74,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       "Other languages upon request": "لغات أخرى عند الطلب",
       "5:30 PM - 8:30 PM": "٥:٣٠ مساءً - ٨:٣٠ مساءً",
       "Services:": "الخدمات:",
+      Tuesday: "الثلاثاء",
       Wednesday: "الأربعاء",
       "Dermatology consultations available": "استشارات الأمراض الجلدية متاحة",
       "Amal Clinic is dedicated to providing quality healthcare to underserved populations in Rhode Island who are underinsured or uninsured, with a special focus on immigrant communities.": "عيادة أمل مكرسة لتقديم رعاية صحية عالية الجودة للسكان المحرومين في رود آيلاند الذين يعانون من نقص التأمين أو عدم وجوده، مع التركيز بشكل خاص على مجتمعات المهاجرين.",
@@ -100,8 +101,8 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       Contact: "Contacto",
       Leadership: "Liderazgo",
       "Call for Appointment": "Llamar para Cita",
-      "Providing free healthcare services to communities in Rhode Island":
-        "Proporcionando atención médica gratuita a comunidades en Rhode Island",
+      "Clinica Esperanza/Hope Clinic serves as the home of Amal Clinic. Through this partnership, we provide free healthcare services to uninsured patients throughout Rhode Island.":
+        "Clinica Esperanza/Hope Clinic es el hogar de Amal Clinic. A través de esta asociación, proporcionamos servicios de atención médica gratuita a pacientes no asegurados en todo Rhode Island.",
       "For appointments, call": "Para citas, llame",
       "All rights reserved": "Todos los derechos reservados",
       "Primary Care": "Atención Primaria",
@@ -148,6 +149,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       "Other languages upon request": "Otros idiomas bajo petición",
       "5:30 PM - 8:30 PM": "5:30 PM - 8:30 PM",
       "Services:": "Servicios:",
+      Tuesday: "Martes",
       Wednesday: "Miércoles",
       "Dermatology consultations available": "Consultas dermatológicas disponibles",
       "Amal Clinic is dedicated to providing quality healthcare to underserved populations in Rhode Island who are underinsured or uninsured, with a special focus on immigrant communities.": "La Clínica Amal se dedica a proporcionar atención médica de calidad a las poblaciones desatendidas en Rhode Island que no tienen seguro o tienen un seguro insuficiente, con un enfoque especial en las comunidades de inmigrantes.",
@@ -174,8 +176,8 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       Contact: "संपर्क",
       Leadership: "नेतृत्व",
       "Call for Appointment": "अपॉइंटमेंट के लिए कॉल करें",
-      "Providing free healthcare services to communities in Rhode Island":
-        "रोड आइलैंड में समुदायों को मुफ्त स्वास्थ्य सेवा प्रदान करना",
+      "Clinica Esperanza/Hope Clinic serves as the home of Amal Clinic. Through this partnership, we provide free healthcare services to uninsured patients throughout Rhode Island.":
+        "क्लिनिका एस्पेरांज़ा/होप क्लिनिक अमल क्लिनिक का घर है। इस साझेदारी के माध्यम से, हम पूरे रोड आइलैंड में बिना बीमा वाले मरीजों को मुफ्त स्वास्थ्य सेवाएं प्रदान करते हैं।",
       "For appointments, call": "अपॉइंटमेंट के लिए, कॉल करें",
       "All rights reserved": "सर्वाधिकार सुरक्षित",
       "Primary Care": "प्राथमिक देखभाल",
@@ -222,6 +224,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       "Other languages upon request": "अनुरोध पर अन्य भाषाएं",
       "5:30 PM - 8:30 PM": "शाम 5:30 - रात 8:30",
       "Services:": "सेवाएं:",
+      Tuesday: "मंगलवार",
       Wednesday: "बुधवार",
       "Dermatology consultations available": "त्वचाविज्ञान परामर्श उपलब्ध है",
       "Amal Clinic is dedicated to providing quality healthcare to underserved populations in Rhode Island who are underinsured or uninsured, with a special focus on immigrant communities.": "अमल क्लिनिक रोड आइलैंड में उन वंचित आबादी को गुणवत्तापूर्ण स्वास्थ्य सेवा प्रदान करने के लिए समर्पित है जो कम बीमित हैं या बिना बीमा के हैं, जिसमें अप्रवासी समुदायों पर विशेष ध्यान दिया गया है।",
@@ -248,8 +251,8 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       Contact: "رابطہ",
       Leadership: "قیادت",
       "Call for Appointment": "اپائنٹمنٹ کے لیے کال کریں",
-      "Providing free healthcare services to communities in Rhode Island":
-        "روڈ آئلینڈ میں برادریوں کو مفت صحت کی دیکھ بھال فراہم کرنا",
+      "Clinica Esperanza/Hope Clinic serves as the home of Amal Clinic. Through this partnership, we provide free healthcare services to uninsured patients throughout Rhode Island.":
+        "کلینکا ایسپیرانزا/ہوپ کلینک امل کلینک کا گھر ہے۔ اس شراکت کے ذریعے، ہم پورے رہوڈ آئی لینڈ میں انشورنس سے محروم مریضوں کو مفت صحت کی دیکھ بھال کی خدمات فراہم کرتے ہیں۔",
       "For appointments, call": "اپائنٹمنٹس کے لیے، کال کریں",
       "All rights reserved": "جملہ حقوق محفوظ ہیں",
       "Primary Care": "بنیادی دیکھ بھال",
@@ -296,6 +299,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       "Other languages upon request": "دیگر زبانیں درخواست پر",
       "5:30 PM - 8:30 PM": "شام 5:30 - رات 8:30",
       "Services:": "خدمات:",
+      Tuesday: "منگل",
       Wednesday: "بدھ",
       "Dermatology consultations available": "ڈرمیٹولوجی مشاورت دستیاب ہے۔",
       "Amal Clinic is dedicated to providing quality healthcare to underserved populations in Rhode Island who are underinsured or uninsured, with a special focus on immigrant communities.": "امل کلینک رہوڈ آئی لینڈ میں ان کم خدمت شدہ آبادیوں کو معیاری صحت کی دیکھ بھال فراہم کرنے کے لیے وقف ہے جو کم بیمہ شدہ ہیں یا غیر بیمہ شدہ ہیں، جس میں تارکین وطن برادریوں پر خصوصی توجہ دی گئی ہے۔",

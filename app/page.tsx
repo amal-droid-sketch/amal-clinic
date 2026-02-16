@@ -27,7 +27,7 @@ export default function Home() {
                 </h1>
               </div>
               <p className="mx-auto max-w-[700px] text-lg text-gray-700 md:text-xl">
-                {translate("Providing free healthcare services to communities in Rhode Island")}
+                {translate("Clinica Esperanza/Hope Clinic serves as the home of Amal Clinic. Through this partnership, we provide free healthcare services to uninsured patients throughout Rhode Island.")}
               </p>
               <p className="text-lg text-gray-700 font-medium">
                 {translate("Call or Email for Appointment")}

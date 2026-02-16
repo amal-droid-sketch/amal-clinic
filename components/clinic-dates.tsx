@@ -10,35 +10,11 @@ export default function ClinicDates() {
   // Update the clinic dates and times
   const clinicDates = [
     {
-      date: "April 30, 2025",
-      day: translate("Wednesday"),
+      date: "February 17, 2026",
+      day: translate("Tuesday"),
       time: "5:30 PM - 8:30 PM",
-      services: ["Primary Care", "Dermatology"],
+      services: ["Dermatology"],
       notes: translate("Dermatology consultations available"),
-      cancelled: false,
-    },
-    {
-      date: "May 21, 2025",
-      day: translate("Wednesday"),
-      time: "5:30 PM - 8:30 PM",
-      services: ["Primary Care"],
-      notes: "",
-      cancelled: false,
-    },
-    {
-      date: "June 4, 2025",
-      day: translate("Wednesday"),
-      time: "5:30 PM - 8:30 PM",
-      services: ["Primary Care"],
-      notes: "",
-      cancelled: true,
-    },
-    {
-      date: "June 18, 2025",
-      day: translate("Wednesday"),
-      time: "5:30 PM - 8:30 PM",
-      services: ["Primary Care"],
-      notes: "",
       cancelled: false,
     },
   ]

@@ -20,7 +20,7 @@ export default function Footer() {
               <span className="text-lg font-bold text-rose-700">Amal Clinic</span>
             </Link>
             <p className="text-sm text-gray-600 text-center md:text-left">
-              {translate("Providing free healthcare to communities in Rhode Island")}
+              {translate("Clinica Esperanza/Hope Clinic serves as the home of Amal Clinic. Through this partnership, we provide free healthcare services to uninsured patients throughout Rhode Island.")}
             </p>
           </div>
           <div className="flex flex-col items-center md:items-end gap-2">
